@@ -1,0 +1,34 @@
+[
+  {
+    "name": "freeCodeCamp",
+    "fullName": "freeCodeCamp/freeCodeCamp",
+    "description": "The open source curriculum for learning to code.",
+    "language": "JavaScript",
+    "stars": 410000,
+    "url": "https://github.com/freeCodeCamp/freeCodeCamp"
+  },
+  {
+    "name": "ripgrep",
+    "fullName": "BurntSushi/ripgrep",
+    "description": "A fast command line search tool written in Rust.",
+    "language": "Rust",
+    "stars": 52000,
+    "url": "https://github.com/BurntSushi/ripgrep"
+  },
+  {
+    "name": "supabase",
+    "fullName": "supabase/supabase",
+    "description": "The open source Firebase alternative.",
+    "language": "TypeScript",
+    "stars": 82000,
+    "url": "https://github.com/supabase/supabase"
+  },
+  {
+    "name": "htmx",
+    "fullName": "bigskysoftware/htmx",
+    "description": "HTML-driven interactions without a large JavaScript framework.",
+    "language": "JavaScript",
+    "stars": 39000,
+    "url": "https://github.com/bigskysoftware/htmx"
+  }
+]
